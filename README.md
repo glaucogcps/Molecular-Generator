@@ -9,7 +9,8 @@ Este trabalho e fundamentado e inspirado na pesquisa original: </br>
 *Viraj Bagal, Rishal Aggarwal, P. K. Vinod, and U. Deva Priyakumar*
 Journal of Chemical Information and Modeling 2022 62 (9), 2064-2076
 DOI: 10.1021/acs.jcim.1c00600
-
+</br>
+[Link para o github original](https://github.com/devalab/molgpt)
 ## Ferramentas e Tecnologias
 
 - **Linguagem:** Python
@@ -42,4 +43,6 @@ A geração e realizada via amostragem autorregressiva a partir de uma semente (
 - **Acurácia de Validação Final:** 89,80%.
 - **Perda (Loss) de Validação Final:** 0.2844.
 - O modelo mostrou-se capaz de capturar regras de valência e propor diversos andaimes moleculares (scaffolds) quimicamente válidos.
+![Grade de Moleculas](resultados_geracao/grade_moleculas.svg)
+
 
