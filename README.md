@@ -1,4 +1,4 @@
-# MolGPT: Geração Molecular de Novo via Transformer-Decoder
+# MolGPT: Geração Molecular via Transformer-Decoder
 
 Este projeto consiste na implementação e validação de um pipeline de geração molecular utilizando a arquitetura MolGPT. O modelo foi treinado em um dataset híbrido de alta diversidade para aprender a gramática de strings SMILES através da tarefa de predição do próximo token (Next Token Prediction), permitindo a geração incondicional e condicional de moléculas.
 
